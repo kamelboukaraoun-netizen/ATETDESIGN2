@@ -97,6 +97,9 @@ SALON.forEach((f, i) => {
   $('salon-grid').append(a);
 });
 
+// Le bouton « Haut » est masqué tant que la première image est visible.
+new IntersectionObserver(([e]) => $('up').classList.toggle('off', e.isIntersecting)).observe(document.querySelector('.hero'));
+
 document.querySelector('.menu nav').addEventListener('click', () => { document.querySelector('.menu').open = false; });
 
 $('demande').addEventListener('submit', (e) => {
