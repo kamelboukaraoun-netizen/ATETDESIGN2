@@ -101,6 +101,11 @@ textarea{resize:vertical}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2.5rem;align-items:baseline}
 .foot a{margin-left:auto;font-weight:600;text-underline-offset:.3em}
 
+.foot .foot-up{margin-left:0;font-weight:400}
+.up{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:calc(1rem + env(safe-area-inset-bottom));z-index:4;display:flex;align-items:center;gap:.4rem;min-height:3rem;padding:0 1rem 0 .8rem;background:var(--green);color:#fff;border:1px solid #ffffff80;border-radius:3px;font-weight:600;text-decoration:none;transition:opacity .2s,visibility .2s,background .15s}
+.up:hover{background:#1f5448}
+.up.off{opacity:0;visibility:hidden}
+
 @media(max-width:860px){
   .nav,.top-cta{display:none}
   .menu{display:block;margin-left:auto;position:relative}
@@ -121,6 +126,7 @@ textarea{resize:vertical}
   .lead{grid-row:auto}
   .result{flex-direction:column;align-items:flex-start}
   .foot a{margin-left:0;width:100%}
+  .foot{padding-bottom:5.5rem}
 }
 @media(max-width:480px){.why dl>div,.two{grid-template-columns:1fr;gap:.35rem}.two{gap:1.25rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
