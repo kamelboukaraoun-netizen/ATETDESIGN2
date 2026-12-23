@@ -97,7 +97,7 @@ textarea{resize:vertical}
 .ask .btn{justify-self:start}
 .hint{font-size:.925rem;margin-top:-.75rem}
 
-.foot{padding-block:2.25rem}
+.foot{padding-block:2.25rem 5.5rem}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2.5rem;align-items:baseline}
 .foot a{margin-left:auto;font-weight:600;text-underline-offset:.3em}
 
@@ -126,7 +126,6 @@ textarea{resize:vertical}
   .lead{grid-row:auto}
   .result{flex-direction:column;align-items:flex-start}
   .foot a{margin-left:0;width:100%}
-  .foot{padding-bottom:5.5rem}
 }
 @media(max-width:480px){.why dl>div,.two{grid-template-columns:1fr;gap:.35rem}.two{gap:1.25rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
